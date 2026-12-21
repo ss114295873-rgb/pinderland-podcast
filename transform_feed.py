@@ -54,7 +54,7 @@ def main() -> int:
 
     set_text(channel, "title", "Pinderland")
     set_text(channel, "link", PAGES_BASE + "/")
-    set_text(channel, "language", "zh-Hant")
+    set_text(channel, "language", "zh-TW")
     set_text(
         channel,
         "description",
