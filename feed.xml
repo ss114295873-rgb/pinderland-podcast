@@ -1,0 +1,62 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
+  <channel>
+    <title>Pinderland</title>
+    <description>好玩的心理學、發展心理學的新發現、每日新聞、科技。歡迎來我的世界，Pin it。</description>
+    <language>zh-Hant</language>
+    <itunes:explicit>false</itunes:explicit>
+    <atom:link href="https://muse.ai/podcasts/feed/1497852986745376/f775e40e-f881-4eec-8fe3-053b015c001a" rel="self" type="application/rss+xml" />
+    <itunes:image href="https://ss114295873-rgb.github.io/pinderland-podcast/cover.jpg" />
+    <image>
+      <url>https://muse.ai/podcasts/media/1497852986745376/f775e40e-f881-4eec-8fe3-053b015c001a/cover.png</url>
+      <title>Pinderland</title>
+      <link>https://muse.ai/podcasts/feed/1497852986745376/f775e40e-f881-4eec-8fe3-053b015c001a</link>
+    </image>
+    <item>
+      <title>Pinderland 每日釘選：大腦與 AI 都在學做決定</title>
+      <description>好玩的心理學、發展心理學新發現、每日新聞與科技。歡迎來我的世界，Pin it。
+
+AI Generated</description>
+      <enclosure url="https://muse.ai/podcasts/media/1497852986745376/f775e40e-f881-4eec-8fe3-053b015c001a/ep-9f87c97e-85f4-48c1-a61b-145965cb8b19.mp3" length="5073380" type="audio/mpeg" />
+      <guid isPermaLink="false">ep-9f87c97e-85f4-48c1-a61b-145965cb8b19</guid>
+      <pubDate>Sat, 19 Dec 2026 17:21:35 +0000</pubDate>
+      <itunes:duration>315</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:author>Pinderland</itunes:author>
+    </item>
+    <item>
+      <title>Pinderland 每日釘選：連結起來，才有韌性</title>
+      <description>好玩的心理學、發展心理學的新發現、每日新聞、科技。歡迎來我的世界，Pin it。今天從台灣珍珠串水網、日本升息、Anthropic 為 AI 研究踩煞車，談到青少年手機渴望思考與工作記憶腦網絡。本集英文術語：韌性 resilience；政策利率 policy rate；預訓練 pretraining；運算乘數 compute multiplier；遞迴自我改進 recursive self-improvement；後設認知 metacognition；渴望思考 desire thinking；問題性手機使用 problematic mobile phone use；自我控制 self-control；工作記憶 working memory；前額葉皮質 prefrontal cortex；數位大腦雙胞胎 digital brain twin；執行意圖 implementation intention。
+
+AI Generated</description>
+      <enclosure url="https://muse.ai/podcasts/media/1497852986745376/f775e40e-f881-4eec-8fe3-053b015c001a/ep-188e350e-667c-4950-bb65-d670ed6edc7f.mp3" length="11193188" type="audio/mpeg" />
+      <guid isPermaLink="false">ep-188e350e-667c-4950-bb65-d670ed6edc7f</guid>
+      <pubDate>Sun, 20 Dec 2026 00:26:34 +0000</pubDate>
+      <itunes:duration>698</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:author>Pinderland</itunes:author>
+    </item>
+    <item>
+      <title>Pinderland 每日釘選：信任要校準，支持要到位</title>
+      <description>好玩的心理學、發展心理學的新發現、每日新聞、科技。歡迎來我的世界，Pin it。今天從普發現金防詐騙、照護空窗與 AI 輔助網攻，談到學校正念課程的證據，以及好學校如何幫到最容易落後的男生。本集英文術語：校準信任 calibrated trust；釣魚 phishing；長期照顧 long-term care；多代理人框架 multi-agent framework；代理型人工智慧 agentic AI；系統性回顧 systematic review；正念課程 mindfulness-based programs；親社會行為 prosocial behavior；學校氣氛 school climate；多基因指數 polygenic index；非認知技能 non-cognitive skills；基因與環境交互作用 gene-environment interaction。
+
+AI Generated</description>
+      <enclosure url="https://muse.ai/podcasts/media/1497852986745376/f775e40e-f881-4eec-8fe3-053b015c001a/ep-f42d85d3-4a88-40cc-aa51-6347b4aed793.mp3" length="11521508" type="audio/mpeg" />
+      <guid isPermaLink="false">ep-f42d85d3-4a88-40cc-aa51-6347b4aed793</guid>
+      <pubDate>Mon, 21 Dec 2026 00:27:27 +0000</pubDate>
+      <itunes:duration>718</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:author>Pinderland</itunes:author>
+    </item>
+    <link>https://ss114295873-rgb.github.io/pinderland-podcast/</link>
+    <itunes:author>Pinderland</itunes:author>
+    <itunes:type>episodic</itunes:type>
+    <itunes:category text="Education" />
+    <itunes:owner>
+      <itunes:name>Pinderland</itunes:name>
+    </itunes:owner>
+  </channel>
+</rss>
