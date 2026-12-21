@@ -1,0 +1,35 @@
+name: Update podcast feed
+
+on:
+  workflow_dispatch:
+  schedule:
+    # Pinderland publishes daily around 00:23 UTC (08:23 Asia/Taipei).
+    # Check a few times a day so a delayed episode still lands the same day.
+    - cron: "35 0,6,12,18 * * *"
+
+permissions:
+  contents: write
+
+jobs:
+  update-feed:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install Pillow
+        run: pip install --quiet pillow
+      - name: Build Apple-ready feed
+        run: python transform_feed.py
+      - name: Commit feed if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add feed.xml cover.jpg
+          if git diff --cached --quiet; then
+            echo "Feed unchanged."
+          else
+            git commit -m "Update Pinderland podcast feed"
+            git push
+          fi
