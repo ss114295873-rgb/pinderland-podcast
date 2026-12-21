@@ -12,6 +12,13 @@
       <title>Pinderland</title>
       <link>https://muse.ai/podcasts/feed/1497852986745376/f775e40e-f881-4eec-8fe3-053b015c001a</link>
     </image>
+    <link>https://ss114295873-rgb.github.io/pinderland-podcast/</link>
+    <itunes:author>Pinderland</itunes:author>
+    <itunes:type>episodic</itunes:type>
+    <itunes:category text="Education" />
+    <itunes:owner>
+      <itunes:name>Pinderland</itunes:name>
+    </itunes:owner>
     <item>
       <title>Pinderland 每日釘選：大腦與 AI 都在學做決定</title>
       <description>好玩的心理學、發展心理學新發現、每日新聞與科技。歡迎來我的世界，Pin it。
@@ -51,12 +58,5 @@ AI Generated</description>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>Pinderland</itunes:author>
     </item>
-    <link>https://ss114295873-rgb.github.io/pinderland-podcast/</link>
-    <itunes:author>Pinderland</itunes:author>
-    <itunes:type>episodic</itunes:type>
-    <itunes:category text="Education" />
-    <itunes:owner>
-      <itunes:name>Pinderland</itunes:name>
-    </itunes:owner>
   </channel>
 </rss>
