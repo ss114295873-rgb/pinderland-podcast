@@ -84,6 +84,15 @@ def main() -> int:
     if email is not None:
         owner.remove(email)
 
+    # Some podcast parsers (including Apple's) only read channel metadata
+    # that appears before the first episode item, so move every non-item
+    # element ahead of the items.
+    items = channel.findall("item")
+    for item in items:
+        channel.remove(item)
+    for item in items:
+        channel.append(item)
+
     for item in channel.findall("item"):
         set_text(item, f"{{{ITUNES}}}explicit", "false")
         set_text(item, f"{{{ITUNES}}}episodeType", "full")
