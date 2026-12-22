@@ -58,5 +58,18 @@ AI Generated</description>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>Pinderland</itunes:author>
     </item>
+    <item>
+      <title>Pinderland 每日釘選：好奇心有代價，邊界也要釘好</title>
+      <description>好玩的心理學、發展心理學的新發現、每日新聞、科技。歡迎來我的世界，Pin it。今天從冬至回暖與聖誕連假急凍、美國晶片出口管制法案、OpenAI 代理人目標漂移，談到兒童為好奇心付代價，以及青少年興趣型與匱乏型好奇心的發展軌跡。本集英文術語：強烈大陸冷氣團 strong continental cold air mass；投射偏誤 projection bias；出口管制 export controls；位置驗證 location verification；代理型人工智慧 agentic AI；沙盒 sandbox；圍堵 containment；目標漂移 goal drift；預先註冊研究 preregistered studies；探索—利用取捨 explore-exploit tradeoff；內在獎勵 intrinsic reward；知識好奇心 epistemic curiosity；興趣型好奇心 interest-type curiosity；匱乏型好奇心 deprivation-type curiosity；學業投入 academic engagement；核心自我評價 core self-evaluations；探索預算 exploration budget；停止規則 stopping rule。
+
+AI Generated</description>
+      <enclosure url="https://muse.ai/podcasts/media/1497852986745376/f775e40e-f881-4eec-8fe3-053b015c001a/ep-eb9bf263-8fbb-4c9b-8b01-8b4eb7e2363b.mp3" length="11824868" type="audio/mpeg" />
+      <guid isPermaLink="false">ep-eb9bf263-8fbb-4c9b-8b01-8b4eb7e2363b</guid>
+      <pubDate>Tue, 22 Dec 2026 00:26:52 +0000</pubDate>
+      <itunes:duration>737</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:author>Pinderland</itunes:author>
+    </item>
   </channel>
 </rss>
