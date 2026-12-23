@@ -71,5 +71,18 @@ AI Generated</description>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>Pinderland</itunes:author>
     </item>
+    <item>
+      <title>Pinderland 每日釘選：自主不是一個人撐，是有人接住</title>
+      <description>好玩的心理學、發展心理學的新發現、每日新聞、科技。歡迎來我的世界，Pin it。今天從病人自主權利法修正、台灣外銷訂單創新高、鴻海與川崎重工的AI機器人合資，談到青少年冷熱執行功能與情緒調節，以及看故事時預設模式網絡的情感同步。本集英文術語：預立醫療決定 advance decision；病人自主 patient autonomy；未來自我連續性 future self-continuity；外銷訂單 export orders；專用積體電路 application-specific integrated circuit (ASIC)；半人形機器人 semi-humanoid robot；實體人工智慧 physical AI；執行功能 executive function；冷執行功能 cool executive function；熱執行功能 hot executive function；情緒調節 emotion regulation；認知再評價 cognitive reappraisal；橫斷研究 cross-sectional study；情感評價 affective appraisal；效價 valence；預設模式網絡 default mode network；主體間同步 inter-subject synchrony；後扣帶皮質 posterior cingulate cortex；功能連結 functional connectivity。
+
+AI Generated</description>
+      <enclosure url="https://muse.ai/podcasts/media/1497852986745376/f775e40e-f881-4eec-8fe3-053b015c001a/ep-74a18101-f6bc-4803-87d5-03e01923e31d.mp3" length="11042660" type="audio/mpeg" />
+      <guid isPermaLink="false">ep-74a18101-f6bc-4803-87d5-03e01923e31d</guid>
+      <pubDate>Wed, 23 Dec 2026 00:26:55 +0000</pubDate>
+      <itunes:duration>688</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:author>Pinderland</itunes:author>
+    </item>
   </channel>
 </rss>
