@@ -84,5 +84,18 @@ AI Generated</description>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>Pinderland</itunes:author>
     </item>
+    <item>
+      <title>Pinderland 每日釘選：看見進步，不等於真的懂</title>
+      <description>好玩的心理學、發展心理學的新發現、每日新聞、科技。歡迎來我的世界，Pin it。今天從普發一萬元時程與防詐、台南新營移工宿舍火警，談到 METR 對 Anthropic 代理人監測的評估、青少年焦慮憂鬱症狀的縱貫網路，以及把進步誤認為理解的學習錯覺。本集英文術語：普發現金 universal cash payment；登記入帳 registration for direct deposit；建築物公共安全申報 building public safety declaration；人工智慧代理人 AI agent；阻擋型分類器 blocking classifier；非同步監測 asynchronous monitoring；失控內部部署 rogue internal deployment；校準 calibration；情緒忽視 emotional neglect；網路分析 network analysis；潛在成長曲線 latent growth curve；認知再評價 cognitive reappraisal；表達抑制 expressive suppression；中心性 centrality；學習錯覺 illusion of learning；外生趨勢 exogenous trend；正向檢驗策略 positive test strategy。
+
+AI Generated</description>
+      <enclosure url="https://muse.ai/podcasts/media/1497852986745376/f775e40e-f881-4eec-8fe3-053b015c001a/ep-22febb62-4e4e-4397-9141-951f0b62b8ab.mp3" length="10298852" type="audio/mpeg" />
+      <guid isPermaLink="false">ep-22febb62-4e4e-4397-9141-951f0b62b8ab</guid>
+      <pubDate>Thu, 24 Dec 2026 00:27:07 +0000</pubDate>
+      <itunes:duration>642</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:author>Pinderland</itunes:author>
+    </item>
   </channel>
 </rss>
