@@ -110,5 +110,18 @@ AI Generated</description>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>Pinderland</itunes:author>
     </item>
+    <item>
+      <title>Pinderland 每日釘選：節制，是心裡的一座橋</title>
+      <description>好玩的心理學、發展心理學的新發現、每日新聞、科技。歡迎來我的世界，Pin it。今天從台灣零到十八歲成長津貼與長照、宏都拉斯與台灣復交評估，談到微軟揭露的低成本 AI 代理攻擊，再走進青少年心理健康的雙因子網路、發展級聯，以及兒童有代價的好奇心。本集英文術語：長照 long-term care；學校投入感 school engagement；承諾機制 commitment device；代理型攻擊框架 agentic offensive framework；詞元 token；推論 inference；快取 cache；多因素驗證 multi-factor authentication；雙因子心理健康模型 dual-factor model of mental health；網路分析 network analysis；節制優勢 temperance strengths；橋樑強度 bridge strength；橫斷面研究 cross-sectional study；壓抑 suppression；自我調節 self-regulation；童年逆境經驗 adverse childhood experiences；內化症狀 internalizing symptoms；情緒失調 emotion dysregulation；發展級聯 developmental cascade；預先註冊 preregistered；探索與利用的權衡 explore-exploit tradeoff；內在獎勵 intrinsic reward。
+
+AI Generated</description>
+      <enclosure url="https://muse.ai/podcasts/media/1497852986745376/f775e40e-f881-4eec-8fe3-053b015c001a/ep-1207493c-e368-452f-9b63-215594597b2f.mp3" length="12481892" type="audio/mpeg" />
+      <guid isPermaLink="false">ep-1207493c-e368-452f-9b63-215594597b2f</guid>
+      <pubDate>Sat, 26 Dec 2026 00:29:01 +0000</pubDate>
+      <itunes:duration>778</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:author>Pinderland</itunes:author>
+    </item>
   </channel>
 </rss>
