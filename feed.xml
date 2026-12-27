@@ -123,5 +123,18 @@ AI Generated</description>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>Pinderland</itunes:author>
     </item>
+    <item>
+      <title>Pinderland 每日釘選：確認，不只是按下去</title>
+      <description>好玩的心理學、發展心理學的新發現、每日新聞、科技。歡迎來我的世界，Pin it。今天從朱邦復與倉頡輸入法、基輔停火結束後的攻擊、台灣簡訊驗證碼退場與搖手機驗證，談到紐約資料中心法，再走進青少年如何解讀中性回饋，以及發炎訊號、內側前額葉與外化行為的初步連結。本集英文術語：倉頡輸入法 Cangjie input method；一次性密碼 one-time password；生物辨識認證 biometric authentication；資料中心 data center；超大規模資料中心 hyperscale data center；社區效益協議 community benefits agreement；情境效價 context valence；中性回饋 neutral feedback；貝氏計算建模 Bayesian computational modeling；信心 confidence；詮釋說 interpretation account；發炎 inflammation；內側前額葉皮質 medial prefrontal cortex；外化行為 externalizing behaviors；結構性磁振造影 structural MRI；生物標記 biomarker。
+
+AI Generated</description>
+      <enclosure url="https://muse.ai/podcasts/media/1497852986745376/f775e40e-f881-4eec-8fe3-053b015c001a/ep-628762b1-bd0c-42a4-9fd7-253bbd6c554e.mp3" length="11130980" type="audio/mpeg" />
+      <guid isPermaLink="false">ep-628762b1-bd0c-42a4-9fd7-253bbd6c554e</guid>
+      <pubDate>Sun, 27 Dec 2026 00:27:47 +0000</pubDate>
+      <itunes:duration>694</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:author>Pinderland</itunes:author>
+    </item>
   </channel>
 </rss>
