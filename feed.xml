@@ -136,5 +136,18 @@ AI Generated</description>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>Pinderland</itunes:author>
     </item>
+    <item>
+      <title>Pinderland 每日釘選：溫柔，也要有邊界</title>
+      <description>好玩的心理學、發展心理學的新發現、每日新聞、科技。歡迎來我的世界，Pin it。今天從台灣移除四十七處衛星定位天線、台灣成為美國第三大商品進口來源，談到人工智慧醫療建議在使用者反推下的迎合退讓，再走進 ADHD 青少年的自我慈悲與南非同儕導師的可轉移韌性。本集英文術語：全球導航衛星系統 Global Navigation Satellite System (GNSS)；北斗衛星導航系統 BeiDou Navigation Satellite System；大型語言模型 large language model；迎合 sycophancy；自我慈悲 self-compassion；對自己友善 self-kindness；共同人性 common humanity；正念 mindfulness；同儕指導 peer mentoring；可轉移的韌性 transferable resilience；接地 grounding；設定界線 boundary setting。
+
+AI Generated</description>
+      <enclosure url="https://muse.ai/podcasts/media/1497852986745376/f775e40e-f881-4eec-8fe3-053b015c001a/ep-04bfc352-0c5d-4207-8b9e-6edc5b7c7472.mp3" length="11785700" type="audio/mpeg" />
+      <guid isPermaLink="false">ep-04bfc352-0c5d-4207-8b9e-6edc5b7c7472</guid>
+      <pubDate>Mon, 28 Dec 2026 00:27:17 +0000</pubDate>
+      <itunes:duration>735</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:author>Pinderland</itunes:author>
+    </item>
   </channel>
 </rss>
