@@ -175,5 +175,18 @@ AI Generated</description>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>Pinderland</itunes:author>
     </item>
+    <item>
+      <title>Pinderland 每日釘選：跨年先守門，再探索</title>
+      <description>好玩的心理學、發展心理學的新發現、每日新聞、科技。歡迎來我的世界，Pin it。今天從台灣 MyData 四十五萬八千九百八十六戶戶籍資料可能外洩與官方查詢、俄烏各釋放三百五十名戰俘和四十八小時新年停火，談到 Google Gemini 四程式碼遭複製，再走進兒童有代價的好奇心與巴西孩子的氣候情緒，最後用探索預算迎接新年。本集英文術語：應用程式介面 application programming interface (API)；零信任 zero trust；戰俘 prisoners of war；停火 ceasefire；員工憑證 employee credential；獨立雲端測試環境 standalone cloud testing environment；模型權重 model weights；預先註冊研究 preregistered studies；探索與利用的權衡 explore-exploit tradeoff；期望值 expected value；半結構式訪談 semi-structured interviews；能動性 agency；集體能動性 collective agency；建設性的希望 constructive hope；探索預算 explore budget。
+
+AI Generated</description>
+      <enclosure url="https://muse.ai/podcasts/media/1497852986745376/f775e40e-f881-4eec-8fe3-053b015c001a/ep-fd2946e1-ff72-4d0b-9c3d-d69515eb3025.mp3" length="9714020" type="audio/mpeg" />
+      <guid isPermaLink="false">ep-fd2946e1-ff72-4d0b-9c3d-d69515eb3025</guid>
+      <pubDate>Thu, 31 Dec 2026 00:26:51 +0000</pubDate>
+      <itunes:duration>605</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:author>Pinderland</itunes:author>
+    </item>
   </channel>
 </rss>
