@@ -188,5 +188,18 @@ AI Generated</description>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>Pinderland</itunes:author>
     </item>
+    <item>
+      <title>Pinderland 每日釘選：年齡不是開關，邊界要會調</title>
+      <description>好玩的心理學、發展心理學的新發現、每日新聞、科技。歡迎來我的世界，Pin it。今天從希臘未滿十五歲社群媒體帳號禁令、美國豪豬法案縮短部分對台軍售程序，談到小米機器人二十小時折箱示範，再走進青春期與執行功能、情緒智力與學業自我效能兩項研究，最後用標籤、證據、下一步三欄練習迎接新年。本集英文術語：社群媒體 social media；年齡驗證 age verification；數位服務法 Digital Services Act；豪豬法案 PORCUPINE Act；武器出口管制法 Arms Export Control Act；北約加夥伴待遇 NATO Plus；通用型機器人基礎模型 generalist robot foundation model；微調 fine-tuning；執行功能 executive function；生態任務 ecological task；橫斷研究 cross-sectional study；情緒智力 emotional intelligence；自我效能 self-efficacy；學業自我效能 academic self-efficacy；路徑分析 path analysis；間接關聯 indirect association；執行意圖 implementation intention。
+
+AI Generated</description>
+      <enclosure url="https://muse.ai/podcasts/media/1497852986745376/f775e40e-f881-4eec-8fe3-053b015c001a/ep-8b51c59b-adcd-4a7b-89b2-60b5191d2fcb.mp3" length="11273060" type="audio/mpeg" />
+      <guid isPermaLink="false">ep-8b51c59b-adcd-4a7b-89b2-60b5191d2fcb</guid>
+      <pubDate>Fri, 01 Jan 2027 00:28:01 +0000</pubDate>
+      <itunes:duration>703</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:author>Pinderland</itunes:author>
+    </item>
   </channel>
 </rss>
